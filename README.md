@@ -1,4 +1,4 @@
-# logo-dev
+# Logo.dev
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,145 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-logo-dev is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://logo.dev/
+Logo.dev provides a fast, scalable API that delivers instant company logos for developers. With millions of verified brand logos available in PNG, WebP, and JPG formats, the service offers a free tier with generous monthly CDN requests, detailed documentation, and easy integration via REST endpoints. It supports brand search, stock ticker logos, crypto logos, and self‑hosting options, making it a versatile solution for branding and UI design.
+
+**Areas:** Logo · Branding · API · CDN · FreeTier
+
+## Logo.dev on APIs.io
+
+Everything profiled for Logo.dev is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/logo-dev/](https://apis.io/providers/logo-dev/)** — or go straight to one of the APIs or properties below.
+
+### APIs (9)
+
+- [Logo.dev Account API](https://apis.io/apis/logo-dev/logo-dev-account-api/) — Your plan and API credit balances.
+- [Logo.dev Brands API](https://apis.io/apis/logo-dev/logo-dev-brands-api/) — Brand profiles, logos, and brandmarks as JSON from api.logo.dev. Metered in API credits.
+- [Logo.dev Flags API](https://apis.io/apis/logo-dev/logo-dev-flags-api/) — Submit domains with incorrect or outdated brand data for review.
+- [Logo.dev Logo CDN API](https://apis.io/apis/logo-dev/logo-dev-logo-cdn-api/) — Logo images served from img.logo.dev. Authenticate with a publishable key in the `token` query parameter. Metered in CDN requests.
+- [Logo.dev Logos API](https://apis.io/apis/logo-dev/logo-dev-logos-api/) — A brand's logo or brandmark as JSON, with a temporary download URL, dimensions, and a blurhash.
+- [Logo.dev Search API](https://apis.io/apis/logo-dev/logo-dev-search-api/) — Find brands by name.
+- [Logo.dev Subscriptions API](https://apis.io/apis/logo-dev/logo-dev-subscriptions-api/) — Choose which brands send you webhook events.
+- [Logo.dev Transaction Enrichment API](https://apis.io/apis/logo-dev/logo-dev-transaction-enrichment-api-api/) — Turn a card transaction descriptor into a merchant identity. Private beta.
+- [Logo.dev Webhook endpoints API](https://apis.io/apis/logo-dev/logo-dev-webhook-endpoints-api/) — Manage the URLs that receive webhook events.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Logo Dev Agentic Access](https://apis.io/agentic-access/logo-dev/logo-dev-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [V2Account](https://apis.io/schemas/logo-dev/logo-dev-v2-account/)
+- [V2Brand](https://apis.io/schemas/logo-dev/logo-dev-v2-brand/)
+- [V2Flag](https://apis.io/schemas/logo-dev/logo-dev-v2-flag/)
+- [V2FlagInput](https://apis.io/schemas/logo-dev/logo-dev-v2-flag-input/)
+- [V2Metadata](https://apis.io/schemas/logo-dev/logo-dev-v2-metadata/)
+- [V2WebhookEndpoint](https://apis.io/schemas/logo-dev/logo-dev-v2-webhook-endpoint/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Logo Dev Context](https://apis.io/jsonld/logo-dev/logo-dev-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Logo.dev API Rules](https://apis.io/rules/logo-dev/logo-dev-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Logo Dev Authentication](https://apis.io/security/logo-dev/logo-dev-authentication/)
+- [Logo Dev Domain Security](https://apis.io/security/logo-dev/logo-dev-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Logo Dev Plans Pricing](https://apis.io/plans/logo-dev/logo-dev-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Logo Dev Rate Limits](https://apis.io/rate-limits/logo-dev/logo-dev-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://logo.dev/)
+- [Documentation](https://www.logo.dev/docs/introduction)
+- [Getting started](https://www.logo.dev/docs/quickstart)
+- [API reference](https://www.logo.dev/docs/api-reference/logo-cdn/get-a-logo)
+- [Pricing](https://www.logo.dev/pricing)
+- [Support](https://www.logo.dev/contact)
+- [Changelog](https://www.logo.dev/docs/changelog)
+- [Terms of service](https://www.logo.dev/legal/terms)
+- [Privacy policy](https://www.logo.dev/legal/privacy)
+- [GitHub](https://github.com/logo-dev)
+- [Status](https://status.logo.dev)
+
+## API Evangelist rating
+
+**Kin Score 64.1** — strong · rubric 0.25.0 · scored 2026-10-31
+
+| Facet | Score |
+|---|---|
+| Discoverability | 65.0 |
+| Contract quality | 63.7 |
+| Contract governance | 70.9 |
+| Operational transparency | 65.3 |
+| Developer ergonomics | 56.4 |
+| Access clarity | 60.0 |
+
+**Agent readiness 64.8** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+
+**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/logo-dev/](https://apis.io/providers/logo-dev/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Logo.dev: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/logo-dev/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
