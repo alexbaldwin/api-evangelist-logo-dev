@@ -81,7 +81,7 @@ Everything profiled for Logo.dev is published on APIs.io rather than in this rep
 - [Logo.dev Logos API](https://apis.io/apis/logo-dev/logo-dev-logos-api/) — A brand's logo or brandmark as JSON, with a temporary download URL, dimensions, and a blurhash.
 - [Logo.dev Search API](https://apis.io/apis/logo-dev/logo-dev-search-api/) — Find brands by name.
 - [Logo.dev Subscriptions API](https://apis.io/apis/logo-dev/logo-dev-subscriptions-api/) — Choose which brands send you webhook events.
-- [Logo.dev Transaction Enrichment API](https://apis.io/apis/logo-dev/logo-dev-transaction-enrichment-api-api/) — Turn a card transaction descriptor into a merchant identity. Private beta.
+- [Logo.dev Transaction Enrichment API](https://apis.io/apis/logo-dev/logo-dev-transaction-enrichment-api-api/) — Identify the merchant behind a merchant name or card-statement descriptor.
 - [Logo.dev Webhook endpoints API](https://apis.io/apis/logo-dev/logo-dev-webhook-endpoints-api/) — Manage the URLs that receive webhook events.
 
 ### Published properties
